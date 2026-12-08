@@ -1,0 +1,6 @@
+{
+  "name": "LT AI",
+  "description": "Independent bilingual AI assistant ecosystem by LT Tapu Sutradhar featuring Liquid Glass UI, streaming chat, RAG document analysis, voice, vision, study, writing, coding, and custom model training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

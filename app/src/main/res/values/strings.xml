@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LT AI</string>
+    <string name="developer_credit">Developed by LT Tapu Sutradhar</string>
+    <string name="tagline_bilingual">Liquid Glass Intelligence • বাংলা &amp; English</string>
+    <string name="demo_mode_badge">LOCAL DEMO MODE (Backend Not Connected)</string>
+    <string name="offline_banner">Offline Mode • Showing cached chats &amp; queued drafts</string>
+    <string name="error_no_internet">No internet connection. Local history remains available.</string>
+    <string name="error_backend_unavailable">LT AI backend is unreachable. Configure server URL in Settings or continue in Local Demo Mode.</string>
+    <string name="error_model_unavailable">Selected model is currently unavailable or not loaded on the backend.</string>
+    <string name="error_multimodal_unsupported">The active model does not support image understanding. Switch to a vision-capable model in Model Center.</string>
+</resources>

@@ -1,0 +1,13 @@
+[Unit]
+Description=LT AI FastAPI Backend Service
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/opt/lt-ai/backend
+EnvironmentFile=/opt/lt-ai/.env
+ExecStart=/opt/lt-ai/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 2
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
